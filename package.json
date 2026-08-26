@@ -2,7 +2,7 @@
 	"name": "redemption",
 	"displayName": "Redemption",
 	"description": "VS Code's built-in Red theme, redeemed with a cursor you can actually see",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"publisher": "attacktive",
 	"license": "MIT",
 	"repository": {
