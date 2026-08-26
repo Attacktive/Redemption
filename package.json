@@ -1,0 +1,41 @@
+{
+	"name": "redemption",
+	"displayName": "Redemption",
+	"description": "VS Code's built-in Red theme, redeemed with a cursor you can actually see",
+	"version": "1.0.0",
+	"publisher": "attacktive",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.134.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"red",
+		"dark",
+		"theme",
+		"cursor",
+		"redemption"
+	],
+	"galleryBanner": {
+		"color": "#390000",
+		"theme": "dark"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"id": "Redemption",
+				"label": "Redemption",
+				"uiTheme": "vs-dark",
+				"path": "./themes/redemption-color-theme.json"
+			}
+		]
+	},
+	"scripts": {
+		"package": "vsce package --no-dependencies --allow-missing-repository"
+	},
+	"devDependencies": {
+		"@vscode/vsce": "^3.9.2"
+	}
+}
