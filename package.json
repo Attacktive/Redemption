@@ -22,6 +22,7 @@
 		"cursor",
 		"redemption"
 	],
+	"icon": "images/icon.png",
 	"galleryBanner": {
 		"color": "#390000",
 		"theme": "dark"
